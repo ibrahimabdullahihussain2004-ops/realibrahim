@@ -1,0 +1,11 @@
+version: 1
+frontend:
+  phase:
+  build:
+  commands: []
+  artifac:
+  baseDirectory: /
+  file:
+  - '**/*'
+  cache:
+  paths:[]
